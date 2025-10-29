@@ -1,0 +1,3 @@
+org.springframework.test.context.ContextCustomizerFactory = \
+    sn.binaire.config.SqlTestContainersSpringContextCustomizerFactory,sn.\
+    binaire.config.KafkaTestContainersSpringContextCustomizerFactory
