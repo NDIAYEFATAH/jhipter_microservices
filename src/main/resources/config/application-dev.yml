@@ -70,6 +70,8 @@ spring:
     console:
       # JHipster uses a custom h2-console initializer
       enabled: true
+      path: /h2-console
+
   liquibase:
     # Remove 'faker' if you do not want the sample data to be loaded automatically
     contexts: dev, faker
